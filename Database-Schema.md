@@ -1,4 +1,4 @@
-![SpaceHunt](https://user-images.githubusercontent.com/66930118/105662260-47a7fc80-5e9d-11eb-8918-0777362dbce9.png)
+![SpaceHunt](https://user-images.githubusercontent.com/66930118/105775648-22ff6380-5f35-11eb-9384-91716aa6f8de.png)
 ## `Users`
 
 | column name       | data type | details                   |
