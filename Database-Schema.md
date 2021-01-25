@@ -21,7 +21,8 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null                       |
-| `description`        | string    | not null |
+| `description`        | string    | not null                       |
+| `subheading`         | string    | not null                       |
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
 
