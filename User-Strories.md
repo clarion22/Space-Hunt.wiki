@@ -159,3 +159,88 @@ on this device**.
 2. **Given** that I am logged-out user
    - **When** I successfuly logged out
    - **Then** I will no longer have privileges granted to authorized users
+
+## Projects
+
+As a **logged-in user**, I want to **see all the furniture types as a grid on the homepage**, so that I can **navigate more easily to the project I am interested in**.
+
+### Projects Questions
+
+- Who will be able to search projects?
+  - Everyone regardless of authentication.
+- What route will be use for Projects?
+  - The route would be /home to get to the project page.
+- How will the projects look on the page?
+  - The projects will be displayed in a column grid with an image and a title/subheading/comment count.
+
+### Projects Acceptance Criteria
+
+1. **Given** that I am a user on the site
+
+   - **When** I want to find a project
+   - **Then** I will use the home page to navigate to the project I am interested in
+
+2. **Given** that I am a user on the site
+
+   - **When** I want to find a project
+   - **Then** I will use the project search feature
+
+3. **Given** that I am a user on the site
+   - **When** a projects page is opened
+   - **Then** it will display the project title, the images of the project, the description, and all user commetns and replies.
+
+## Discussion
+
+As a **logged-in user**, I want to **leave comments on a project page**, so that I can **share my opinion with the audience**.
+
+### Discussion Questions
+
+- How will the user leave comments on the project?
+  - The user will be able to leave comments to their workshop by typing their comment in the review field.
+- Can a user delete comments?
+  - Yes they can remove comments by clicking the delete button.
+
+### Discussion Acceptance Criteria
+
+1. **Given** that I am a logged-in user on the site
+
+   - **When** I want to leave a comment on the project page
+   - **Then** I type my comment in the discussion input field and click the submit button.
+
+## Reviews
+
+As a **logged-in user**, I want to **leave a reply on a comment**, so that I can **share my opinion on the comment.**.
+
+As a **unauthenticated user**, I want to **view the comments and replies**, so that I can **read other people's opinions**.
+
+### Review Questions
+
+- Can any user leave a reply?
+  - Only logged-in users are able to leave a reply.
+- What happens if an unauthenticated user tries to leave a review?
+  - The comment box is not available until a user is logged in.
+- Can any user see a review?
+  - Yes, all users have access to this functionality
+- How does a logged-in user leave a review?
+  - There will be a text input for the user to type in and a submit button.
+- Can the user make more than one reply per comment?
+  -Yes the user is not limited to just one comment.
+- How will a user know that the comment has been submitted?
+  - An AJAX call will be made and a reply will be displayed under the comment.
+
+### Review Acceptance Criteria
+
+1. **Given** that I am an unauthenticated user on the site
+
+   - **When** I want to leave a reply on a comment
+   - **Then** I must sign up or log in
+
+2. **Given** that I am a logged-in user on the site
+
+   - **When** I want to leave a reply on a comment
+   - **Then** I can fill in the text input on the project page and click submit when the reply has been written
+
+3. **Given** that I am a logged-in user on the site
+   - **When** I have typed a reply on a comment and clicked submit
+   - **Then** the reply will appear in the comment thread
+
